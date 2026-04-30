@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   // IMPORTANTE: Altere para o nome do seu repositório no GitHub
-  base: '/neriegica/', 
+  base: '/gicaeneri/', 
 })
